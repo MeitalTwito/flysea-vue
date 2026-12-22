@@ -3,2592 +3,3024 @@
     1,
     1,
     5,
-    "#9ca9a2"
+    "#9ca9a2",
+    "Wind Chime Gray"
   ],
   "936": [
     1,
     2,
     9,
-    "#cbc5d4"
+    "#cbc5d4",
+    "Purple Mist"
   ],
   "189": [
     1,
     3,
     2,
-    "#333949"
+    "#333949",
+    "Blue-black"
   ],
   "175": [
     1,
     4,
     2,
-    "#4f5965"
+    "#4f5965",
+    "Slate Gray"
   ],
   "237": [
     1,
     5,
     3,
-    "#55606e"
+    "#55606e",
+    "Mystic Gray"
   ],
   "215": [
     1,
     6,
     3,
-    "#758ba3"
+    "#758ba3",
+    "Cerulean Gray"
   ],
   "415": [
     1,
     7,
     5,
-    "#789bad"
+    "#789bad",
+    "Cloud Blue"
   ],
   "754": [
     1,
     8,
     8,
-    "#abb8be"
+    "#abb8be",
+    "Sea Stone Gray"
   ],
   "542": [
     1,
     9,
     6,
-    "#4e5863"
+    "#4e5863",
+    "Pigeon Blue"
   ],
   "541": [
     1,
     10,
     6,
-    "#617381"
+    "#617381",
+    "Dutch Blue"
   ],
   "610": [
     1,
     11,
     7,
-    "#a0adac"
+    "#a0adac",
+    "Cool Gray"
   ],
   "765": [
     1,
     12,
     8,
-    "#7f7875"
+    "#7f7875",
+    "Sandstone"
   ],
   "474": [
     2,
     1,
     5,
-    "#d1b5ac"
+    "#d1b5ac",
+    "Pale Rose"
   ],
   "043": [
     2,
     2,
     1,
-    "#605c58"
+    "#605c58",
+    "Nut-brown"
   ],
   "161": [
     2,
     3,
     2,
-    "#5c5148"
+    "#5c5148",
+    "Chocolate"
   ],
   "943": [
     2,
     4,
     9,
-    "#6b615a"
+    "#6b615a",
+    "Chesnut Brown"
   ],
   "439": [
     2,
     5,
     5,
-    "#676460"
+    "#676460",
+    "Limestone Brown"
   ],
   "582": [
     2,
     6,
     6,
-    "#64604e"
+    "#64604e",
+    "Brownish Green"
   ],
   "171": [
     2,
     7,
     2,
-    "#a09d9a"
+    "#a09d9a",
+    "Coffee Gray"
   ],
   "114": [
     2,
     8,
     2,
-    "#9ca1a4"
+    "#9ca1a4",
+    "Deeper Warm Gray"
   ],
   "333": [
     2,
     9,
     4,
-    "#707376"
+    "#707376",
+    "Dark Gray"
   ],
   "430": [
     2,
     10,
     5,
-    "#7f858d"
+    "#7f858d",
+    "Slate Gray"
   ],
   "015": [
     2,
     11,
     1,
-    "#8c9497"
+    "#8c9497",
+    "Gray"
   ],
   "680": [
     2,
     12,
     7,
-    "#43484e"
+    "#43484e",
+    "Stone Gray"
   ],
   "750": [
     3,
     1,
     8,
-    "#bb8f6d"
+    "#bb8f6d",
+    "Wheat"
   ],
   "466": [
     3,
     2,
     5,
-    "#d19972"
+    "#d19972",
+    "Clay Colour"
   ],
   "657": [
     3,
     3,
     7,
-    "#e8c99f"
+    "#e8c99f",
+    "Desert Yellow"
   ],
   "648": [
     3,
     4,
     7,
-    "#c59e7c"
+    "#c59e7c",
+    "Light Taupe"
   ],
   "155": [
     3,
     5,
     2,
-    "#f8c39a"
+    "#f8c39a",
+    "Naples Yellow"
   ],
   "148": [
     3,
     6,
     2,
-    "#fecd74"
+    "#fecd74",
+    "Light Yellow"
   ],
   "713": [
     3,
     7,
     8,
-    "#fde1c0"
+    "#fde1c0",
+    "Ivory Orange"
   ],
   "489": [
     3,
     8,
     5,
-    "#fed9a7"
+    "#fed9a7",
+    "Flesh"
   ],
   "649": [
     3,
     9,
     7,
-    "#feb57d"
+    "#feb57d",
+    "Light Orange"
   ],
   "140": [
     3,
     10,
     2,
-    "#fca264"
+    "#fca264",
+    "Apricot Orange"
   ],
   "232": [
     3,
     11,
     3,
-    "#74625d"
+    "#74625d",
+    "Tawny"
   ],
   "751": [
     3,
     12,
     8,
-    "#998678"
+    "#998678",
+    "Agarwood Brown"
   ],
   "480": [
     4,
     1,
     5,
-    "#bb9f8d"
+    "#bb9f8d",
+    "Spiced Sand"
   ],
   "065": [
     4,
     2,
     1,
-    "#e1bd9f"
+    "#e1bd9f",
+    "Bisque"
   ],
   "654": [
     4,
     3,
     7,
-    "#edc299"
+    "#edc299",
+    "Sorbet Pop"
   ],
   "159": [
     4,
     4,
     2,
-    "#fdc7a3"
+    "#fdc7a3",
+    "Cream Orange"
   ],
   "144": [
     4,
     5,
     2,
-    "#ba6950"
+    "#ba6950",
+    "Sweet Tangerine"
   ],
   "653": [
     4,
     6,
     7,
-    "#df885c"
+    "#df885c",
+    "Buckskin Brown"
   ],
   "604": [
     4,
     7,
     7,
-    "#f77e45"
+    "#f77e45",
+    "Orange"
   ],
   "127": [
     4,
     8,
     2,
-    "#ff9881"
+    "#ff9881",
+    "Bubble Orange"
   ],
   "932": [
     4,
     9,
     9,
-    "#f2b9a6"
+    "#f2b9a6",
+    "Vibrant Orange"
   ],
   "151": [
     4,
     10,
     2,
-    "#f88f51"
+    "#f88f51",
+    "Fresh Orange"
   ],
   "112": [
     4,
     11,
     2,
-    "#f47a3e"
+    "#f47a3e",
+    "Pineapple Red"
   ],
   "724": [
     4,
     12,
     8,
-    "#b87b65"
+    "#b87b65",
+    "Raw Umber"
   ],
   "200": [
     5,
     1,
     3,
-    "#f1eea5"
+    "#f1eea5",
+    "Velvet Yellow"
   ],
   "930": [
     5,
     2,
     9,
-    "#feff91"
+    "#feff91",
+    "Vibrant Yellow"
   ],
   "087": [
     5,
     3,
     1,
-    "#fffe97"
+    "#fffe97",
+    "Jasmine"
   ],
   "101": [
     5,
     4,
     2,
-    "#fffe7a"
+    "#fffe7a",
+    "Joyful Yellow"
   ],
   "102": [
     5,
     5,
     2,
-    "#ffec5b"
+    "#ffec5b",
+    "Pure Yellow"
   ],
   "923": [
     5,
     6,
     9,
-    "#ffff87"
+    "#ffff87",
+    "F-Yellow"
   ],
   "115": [
     5,
     7,
     2,
-    "#fee545"
+    "#fee545",
+    "Yellow"
   ],
   "152": [
     5,
     8,
     2,
-    "#fee355"
+    "#fee355",
+    "Bright Yellow"
   ],
   "656": [
     5,
     9,
     7,
-    "#fedd7e"
+    "#fedd7e",
+    "Soft Yellow"
   ],
   "506": [
     5,
     10,
     6,
-    "#ffe8c4"
+    "#ffe8c4",
+    "Natural Pink"
   ],
   "475": [
     5,
     11,
     5,
-    "#fbe4bb"
+    "#fbe4bb",
+    "Yellowish"
   ],
   "922": [
     5,
     12,
     9,
-    "#feedc6"
+    "#feedc6",
+    "Light Beige"
   ],
   "003": [
     6,
     1,
     1,
-    "#feedca"
+    "#feedca",
+    "Beige"
   ],
   "603": [
     6,
     2,
     7,
-    "#fed74a"
+    "#fed74a",
+    "Egg-Yellow"
   ],
   "615": [
     6,
     3,
     7,
-    "#fdcc43"
+    "#fdcc43",
+    "Lemon"
   ],
   "199": [
     6,
     4,
     2,
-    "#fdc844"
+    "#fdc844",
+    "Sunflower Yellow"
   ],
   "122": [
     6,
     5,
     2,
-    "#fab56a"
+    "#fab56a",
+    "Mango Yellow"
   ],
   "129": [
     6,
     6,
     2,
-    "#fab056"
+    "#fab056",
+    "Medium Yellow"
   ],
   "597": [
     6,
     7,
     6,
-    "#fa9948"
+    "#fa9948",
+    "Amber"
   ],
   "786": [
     6,
     8,
     8,
-    "#fdaf42"
+    "#fdaf42",
+    "Yellow Orange"
   ],
   "105": [
     6,
     9,
     2,
-    "#fca951"
+    "#fca951",
+    "Caramel Orange"
   ],
   "165": [
     6,
     10,
     2,
-    "#fa8b4b"
+    "#fa8b4b",
+    "Persimmon"
   ],
   "618": [
     6,
     11,
     7,
-    "#ce9d62"
+    "#ce9d62",
+    "Mustard"
   ],
   "426": [
     6,
     12,
     5,
-    "#8d6f55"
+    "#8d6f55",
+    "Earth Red"
   ],
   "485": [
     7,
     1,
     5,
-    "#f98261"
+    "#f98261",
+    "Reddish Orange"
   ],
   "156": [
     7,
     2,
     2,
-    "#f1a681"
+    "#f1a681",
+    "Dreamy Orange"
   ],
   "040": [
     7,
     3,
     1,
-    "#f29d63"
+    "#f29d63",
+    "F-Orange"
   ],
   "486": [
     7,
     4,
     5,
-    "#f68e79"
+    "#f68e79",
+    "Salmon"
   ],
   "202": [
     7,
     5,
     3,
-    "#fdba8c"
+    "#fdba8c",
+    "Coral"
   ],
   "488": [
     7,
     6,
     5,
-    "#f5d2c4"
+    "#f5d2c4",
+    "Nude Pop"
   ],
   "075": [
     7,
     7,
     1,
-    "#ffede2"
+    "#ffede2",
+    "Gouache Pink"
   ],
   "487": [
     7,
     8,
     5,
-    "#f9aca4"
+    "#f9aca4",
+    "Light Salmon"
   ],
   "624": [
     7,
     9,
     7,
-    "#f7bdb8"
+    "#f7bdb8",
+    "Grapefruit Pink"
   ],
   "928": [
     7,
     10,
     9,
-    "#fecece"
+    "#fecece",
+    "Peach Blossom"
   ],
   "689": [
     7,
     11,
     7,
-    "#ecc5c4"
+    "#ecc5c4",
+    "Blush"
   ],
   "138": [
     7,
     12,
     2,
-    "#fcdcc0"
+    "#fcdcc0",
+    "Warm Skin Tone"
   ],
   "320": [
     8,
     1,
     4,
-    "#fff3ed"
+    "#fff3ed",
+    "Rose Quartz"
   ],
   "555": [
     8,
     2,
     6,
-    "#ffb7aa"
+    "#ffb7aa",
+    "Nude Orange"
   ],
   "912": [
     8,
     3,
     9,
-    "#f0a9b4"
+    "#f0a9b4",
+    "Dreamy Pink"
   ],
   "203": [
     8,
     4,
     3,
-    "#f08683"
+    "#f08683",
+    "Coral Pink"
   ],
   "802": [
     8,
     5,
     9,
-    "#ed6f73"
+    "#ed6f73",
+    "F-Red"
   ],
   "417": [
     8,
     6,
     5,
-    "#f16a64"
+    "#f16a64",
+    "Vermilion"
   ],
   "355": [
     8,
     7,
     4,
-    "#b42b33"
+    "#b42b33",
+    "Tomata"
   ],
   "354": [
     8,
     8,
     4,
-    "#9b4940"
+    "#9b4940",
+    "Dark Red"
   ],
   "605": [
     8,
     9,
     7,
-    "#ca2f3c"
+    "#ca2f3c",
+    "Red"
   ],
   "664": [
     8,
     10,
     7,
-    "#c03343"
+    "#c03343",
+    "Rosy Red"
   ],
   "523": [
     8,
     11,
     6,
-    "#bf3c42"
+    "#bf3c42",
+    "Chili Red"
   ],
   "347": [
     8,
     12,
     4,
-    "#cd3d4d"
+    "#cd3d4d",
+    "Flame Red"
   ],
   "B14": [
     9,
     1,
     10,
-    "#75bfcc"
+    "#75bfcc",
+    "Starlight Cyan"
   ],
   "B20": [
     9,
     2,
     10,
-    "#4f91b7"
+    "#4f91b7",
+    "Light Cyan"
   ],
   "B23": [
     9,
     3,
     10,
-    "#428fd2"
+    "#428fd2",
+    "Pale Blue"
   ],
   "B09": [
     9,
     4,
     10,
-    "#3d5e7b"
+    "#3d5e7b",
+    "Indigo Blue"
   ],
   "G27": [
     9,
     5,
     11,
-    "#3c677d"
+    "#3c677d",
+    "Deep Bright Green"
   ],
   "G23": [
     9,
     6,
     11,
-    "#3f828a"
+    "#3f828a",
+    "Tinge Green"
   ],
   "B17": [
     9,
     7,
     10,
-    "#89b0e1"
+    "#89b0e1",
+    "Stealing Blue"
   ],
   "B16": [
     9,
     8,
     10,
-    "#5a8ed5"
+    "#5a8ed5",
+    "Blue Sky"
   ],
   "B19": [
     9,
     9,
     10,
-    "#415da6"
+    "#415da6",
+    "French Ultramarine"
   ],
   "B18": [
     9,
     10,
     10,
-    "#9ebfe8"
+    "#9ebfe8",
+    "Misty Blue"
   ],
   "P15": [
     9,
     11,
     12,
-    "#91a2d7"
+    "#91a2d7",
+    "Snow Mauve"
   ],
   "B13": [
     9,
     12,
     10,
-    "#dfeff8"
+    "#dfeff8",
+    "Cloudy Blue"
   ],
   "P11": [
     10,
     1,
     12,
-    "#5b4a86"
+    "#5b4a86",
+    "Gem Purple"
   ],
   "P12": [
     10,
     2,
     12,
-    "#836bab"
+    "#836bab",
+    "Ultramarine Violet"
   ],
   "P13": [
     10,
     3,
     12,
-    "#6f5b9c"
+    "#6f5b9c",
+    "Purple Reed"
   ],
   "P08": [
     10,
     4,
     12,
-    "#9964a2"
+    "#9964a2",
+    "Dazzling Purple"
   ],
   "P09": [
     10,
     5,
     12,
-    "#d072a3"
+    "#d072a3",
+    "Orchid Purple"
   ],
   "P10": [
     10,
     6,
     12,
-    "#e99cc5"
+    "#e99cc5",
+    "Pearl Pink"
   ],
   "P17": [
     10,
     7,
     12,
-    "#a068ae"
+    "#a068ae",
+    "Platycodon Purple"
   ],
   "P18": [
     10,
     8,
     12,
-    "#c99ad5"
+    "#c99ad5",
+    "Mallow Purple"
   ],
   "M06": [
     10,
     9,
     15,
-    "#bca6bd"
+    "#bca6bd",
+    "Peony Pink"
   ],
   "M10": [
     10,
     10,
     15,
-    "#fce5ea"
+    "#fce5ea",
+    "Apricot Blossom Pink"
   ],
   "R16": [
     10,
     11,
     13,
-    "#ab98a1"
+    "#ab98a1",
+    "Quartz"
   ],
   "R18": [
     10,
     12,
     13,
-    "#9c8792"
+    "#9c8792",
+    "Tundra Pink"
   ],
   "G28": [
     11,
     1,
     11,
-    "#87ba4c"
+    "#87ba4c",
+    "Permanent Green"
   ],
   "G29": [
     11,
     2,
     11,
-    "#75a742"
+    "#75a742",
+    "Sunlit Green"
   ],
   "G20": [
     11,
     3,
     11,
-    "#6ca34f"
+    "#6ca34f",
+    "Fruit Green"
   ],
   "G25": [
     11,
     4,
     11,
-    "#5c6761"
+    "#5c6761",
+    "Ink Green"
   ],
   "G26": [
     11,
     5,
     11,
-    "#4a6763"
+    "#4a6763",
+    "Hunter Green"
   ],
   "G21": [
     11,
     6,
     11,
-    "#6b7f68"
+    "#6b7f68",
+    "Lawn Green"
   ],
   "G24": [
     11,
     7,
     11,
-    "#457b5d"
+    "#457b5d",
+    "Deep Grass Green"
   ],
   "G30": [
     11,
     8,
     11,
-    "#489057"
+    "#489057",
+    "Greenish Dark"
   ],
   "G18": [
     11,
     9,
     11,
-    "#629280"
+    "#629280",
+    "Dark Bush Green"
   ],
   "G31": [
     11,
     10,
     11,
-    "#6bb683"
+    "#6bb683",
+    "Dream Green"
   ],
   "G16": [
     11,
     11,
     11,
-    "#799c93"
+    "#799c93",
+    "Cardamom Green"
   ],
   "G35": [
     11,
     12,
     11,
-    "#979d86"
+    "#979d86",
+    "Sage Green"
   ],
   "G34": [
     12,
     1,
     11,
-    "#5ac2a5"
+    "#5ac2a5",
+    "Menthol Wave"
   ],
   "G36": [
     12,
     2,
     11,
-    "#4fbd96"
+    "#4fbd96",
+    "Bamboo Cyan"
   ],
   "G37": [
     12,
     3,
     11,
-    "#6cd3b7"
+    "#6cd3b7",
+    "Turquoise"
   ],
   "G17": [
     12,
     4,
     11,
-    "#8fa87f"
+    "#8fa87f",
+    "Green Plum"
   ],
   "G33": [
     12,
     5,
     11,
-    "#e2f3b1"
+    "#e2f3b1",
+    "F-Light Green"
   ],
   "G22": [
     12,
     6,
     11,
-    "#edfac1"
+    "#edfac1",
+    "White Grape"
   ],
   "G19": [
     12,
     7,
     11,
-    "#d8d9b5"
+    "#d8d9b5",
+    "Mid-summer Green"
   ],
   "YG1": [
     12,
     8,
     14,
-    "#bbb7a1"
+    "#bbb7a1",
+    "Misty Yellow"
   ],
   "G32": [
     12,
     9,
     11,
-    "#877f53"
+    "#877f53",
+    "Grass Ash Green"
   ],
   "B25": [
     12,
     10,
     10,
-    "#5d9baa"
+    "#5d9baa",
+    "Cool Cyan"
   ],
   "B21": [
     12,
     11,
     10,
-    "#498393"
+    "#498393",
+    "French Verditer"
   ],
   "B22": [
     12,
     12,
     10,
-    "#3b6c7a"
+    "#3b6c7a",
+    "Jadeite Blue"
   ],
   "747": [
     13,
     1,
     8,
-    "#5eac61"
+    "#5eac61",
+    "Spring Onion"
   ],
   "353": [
     13,
     2,
     4,
-    "#64b174"
+    "#64b174",
+    "Rapeseed"
   ],
   "578": [
     13,
     3,
     6,
-    "#70986d"
+    "#70986d",
+    "Bluish Green"
   ],
   "346": [
     13,
     4,
     4,
-    "#6cbc86"
+    "#6cbc86",
+    "Beryl Blue"
   ],
   "589": [
     13,
     5,
     6,
-    "#81c887"
+    "#81c887",
+    "BV Green"
   ],
   "103": [
     13,
     6,
     2,
-    "#7a8978"
+    "#7a8978",
+    "Slate Blue"
   ],
   "622": [
     13,
     7,
     7,
-    "#7fa395"
+    "#7fa395",
+    "Light Turquoise"
   ],
   "262": [
     13,
     8,
     3,
-    "#849487"
+    "#849487",
+    "Grayish Green"
   ],
   "422": [
     13,
     9,
     5,
-    "#737a76"
+    "#737a76",
+    "Dusty Emerald"
   ],
   "795": [
     13,
     10,
     8,
-    "#4b655f"
+    "#4b655f",
+    "Dark Green"
   ],
   "343": [
     13,
     11,
     4,
-    "#496456"
+    "#496456",
+    "Aquamarine"
   ],
   "394": [
     13,
     12,
     4,
-    "#4b524c"
+    "#4b524c",
+    "Deep Moss Green"
   ],
   "393": [
     14,
     1,
     4,
-    "#4e5950"
+    "#4e5950",
+    "Black Green"
   ],
   "575": [
     14,
     2,
     6,
-    "#404c48"
+    "#404c48",
+    "Olive Green"
   ],
   "634": [
     14,
     3,
     7,
-    "#6a825e"
+    "#6a825e",
+    "Avocado"
   ],
   "362": [
     14,
     4,
     4,
-    "#647d5f"
+    "#647d5f",
+    "Forest Green"
   ],
   "614": [
     14,
     5,
     7,
-    "#8dd187"
+    "#8dd187",
+    "Emerald Green"
   ],
   "627": [
     14,
     6,
     7,
-    "#baefc4"
+    "#baefc4",
+    "Mint Green"
   ],
   "225": [
     14,
     7,
     3,
-    "#caf7cc"
+    "#caf7cc",
+    "Hazy Green"
   ],
   "223": [
     14,
     8,
     3,
-    "#c8f3cd"
+    "#c8f3cd",
+    "Mineral Green"
   ],
   "027": [
     14,
     9,
     1,
-    "#c4d2b9"
+    "#c4d2b9",
+    "Ocean Spray"
   ],
   "902": [
     14,
     10,
     9,
-    "#a1f892"
+    "#a1f892",
+    "F-Green"
   ],
   "293": [
     14,
     11,
     3,
-    "#8cb445"
+    "#8cb445",
+    "Bright Green"
   ],
   "916": [
     14,
     12,
     9,
-    "#d6ffa8"
+    "#d6ffa8",
+    "Vibrant Green"
   ],
   "190": [
     15,
     1,
     2,
-    "#5593c2"
+    "#5593c2",
+    "Lake Blue"
   ],
   "128": [
     15,
     2,
     2,
-    "#7892bb"
+    "#7892bb",
+    "Periwinkle"
   ],
   "238": [
     15,
     3,
     3,
-    "#5e8fab"
+    "#5e8fab",
+    "Celestial Cyan"
   ],
   "279": [
     15,
     4,
     3,
-    "#92b2c9"
+    "#92b2c9",
+    "Autumn Blue"
   ],
   "220": [
     15,
     5,
     3,
-    "#65beda"
+    "#65beda",
+    "Peacock Blue"
   ],
   "222": [
     15,
     6,
     3,
-    "#7fd5dd"
+    "#7fd5dd",
+    "Crystal Blue"
   ],
   "298": [
     15,
     7,
     3,
-    "#98dff1"
+    "#98dff1",
+    "Milky Blue"
   ],
   "628": [
     15,
     8,
     7,
-    "#b1e3ed"
+    "#b1e3ed",
+    "Sky Blue"
   ],
   "537": [
     15,
     9,
     6,
-    "#b9dcdf"
+    "#b9dcdf",
+    "Blue Grey"
   ],
   "204": [
     15,
     10,
     3,
-    "#97bcc4"
+    "#97bcc4",
+    "Mountain Blue"
   ],
   "510": [
     15,
     11,
     6,
-    "#3d919c"
+    "#3d919c",
+    "Cyan Blue"
   ],
   "572": [
     15,
     12,
     6,
-    "#5db9c2"
+    "#5db9c2",
+    "Coral Cyan"
   ],
   "325": [
     16,
     1,
     4,
-    "#57b1b8"
+    "#57b1b8",
+    "Jade Green"
   ],
   "602": [
     16,
     2,
     7,
-    "#63c3bc"
+    "#63c3bc",
+    "Pale Green"
   ],
   "012": [
     16,
     3,
     1,
-    "#a1e9e1"
+    "#a1e9e1",
+    "Pool"
   ],
   "226": [
     16,
     4,
     3,
-    "#96dfcb"
+    "#96dfcb",
+    "Cyan Green"
   ],
   "331": [
     16,
     5,
     4,
-    "#a9ecd8"
+    "#a9ecd8",
+    "Faint Green"
   ],
   "317": [
     16,
     6,
     4,
-    "#bef5ed"
+    "#bef5ed",
+    "Glacial Stream"
   ],
   "315": [
     16,
     7,
     4,
-    "#385a6a"
+    "#385a6a",
+    "Dark Teal"
   ],
   "771": [
     16,
     8,
     8,
-    "#45757b"
+    "#45757b",
+    "Deep Sea Green"
   ],
   "609": [
     16,
     9,
     7,
-    "#498c89"
+    "#498c89",
+    "Peacock Green"
   ],
   "351": [
     16,
     10,
     4,
-    "#40a399"
+    "#40a399",
+    "Gemstone Green"
   ],
   "770": [
     16,
     11,
     8,
-    "#648187"
+    "#648187",
+    "Sage"
   ],
   "561": [
     16,
     12,
     6,
-    "#4eaa7f"
+    "#4eaa7f",
+    "Green"
   ],
   "757": [
     17,
     1,
     8,
-    "#a74541"
+    "#a74541",
+    "Agate Orange"
   ],
   "519": [
     17,
     2,
     6,
-    "#8d373b"
+    "#8d373b",
+    "Deep Crimson"
   ],
   "525": [
     17,
     3,
     6,
-    "#9b3540"
+    "#9b3540",
+    "Cherry Red"
   ],
   "518": [
     17,
     4,
     6,
-    "#9a3f4c"
+    "#9a3f4c",
+    "Deep Red"
   ],
   "753": [
     17,
     5,
     8,
-    "#ad4e58"
+    "#ad4e58",
+    "Pomegranate"
   ],
   "760": [
     17,
     6,
     8,
-    "#a36063"
+    "#a36063",
+    "Mocha"
   ],
   "160": [
     17,
     7,
     2,
-    "#814f58"
+    "#814f58",
+    "Pale Apricot"
   ],
   "781": [
     17,
     8,
     8,
-    "#7c4849"
+    "#7c4849",
+    "Maroon"
   ],
   "759": [
     17,
     9,
     8,
-    "#874647"
+    "#874647",
+    "Barn Red"
   ],
   "762": [
     17,
     10,
     8,
-    "#6c4043"
+    "#6c4043",
+    "Chestnut"
   ],
   "761": [
     17,
     11,
     8,
-    "#644143"
+    "#644143",
+    "Terra Rossa"
   ],
   "061": [
     17,
     12,
     1,
-    "#e09d8f"
+    "#e09d8f",
+    "Cinnamon"
   ],
   "619": [
     18,
     1,
     7,
-    "#ba7269"
+    "#ba7269",
+    "Rouge"
   ],
   "516": [
     18,
     2,
     6,
-    "#b66a6b"
+    "#b66a6b",
+    "Hazy Red"
   ],
   "493": [
     18,
     3,
     5,
-    "#c07071"
+    "#c07071",
+    "Sandalwood"
   ],
   "031": [
     18,
     4,
     1,
-    "#cd726c"
+    "#cd726c",
+    "Carmine"
   ],
   "501": [
     18,
     5,
     6,
-    "#bf9897"
+    "#bf9897",
+    "Rose Brown"
   ],
   "521": [
     18,
     6,
     6,
-    "#a48285"
+    "#a48285",
+    "Dusty Lavender"
   ],
   "620": [
     18,
     7,
     7,
-    "#7f5e5d"
+    "#7f5e5d",
+    "Brown"
   ],
   "376": [
     18,
     8,
     4,
-    "#ec7180"
+    "#ec7180",
+    "Fuchsia Pink"
   ],
   "185": [
     18,
     9,
     2,
-    "#e75465"
+    "#e75465",
+    "Raspberry"
   ],
   "377": [
     18,
     10,
     4,
-    "#e75b73"
+    "#e75b73",
+    "Camellia Red"
   ],
   "212": [
     18,
     11,
     3,
-    "#ef6281"
+    "#ef6281",
+    "Lotus Red"
   ],
   "014": [
     18,
     12,
     1,
-    "#d2436b"
+    "#d2436b",
+    "Pitaya Color"
   ],
   "Y17": [
     19,
     1,
     14,
-    "#9e9287"
+    "#9e9287",
+    "Smoke Gray"
   ],
   "Y03": [
     19,
     2,
     14,
-    "#dca27e"
+    "#dca27e",
+    "Rutabaga Yellow"
   ],
   "Y18": [
     19,
     3,
     14,
-    "#9f826d"
+    "#9f826d",
+    "Fragrant Brown"
   ],
   "Y13": [
     19,
     4,
     14,
-    "#9e8b6a"
+    "#9e8b6a",
+    "Ocher Yellow"
   ],
   "Y05": [
     19,
     5,
     14,
-    "#b79759"
+    "#b79759",
+    "Muddy Yellow"
   ],
   "CG4": [
     19,
     6,
     15,
-    "#797e7f"
+    "#797e7f",
+    "Fossil"
   ],
   "G14": [
     19,
     7,
     11,
-    "#cbd89e"
+    "#cbd89e",
+    "Bean Green"
   ],
   "Y15": [
     19,
     8,
     14,
-    "#fff980"
+    "#fff980",
+    "Neon Yellow"
   ],
   "Y14": [
     19,
     9,
     14,
-    "#fdf8c8"
+    "#fdf8c8",
+    "Vanilla Yellow"
   ],
   "H00": [
     19,
     10,
     15,
-    "#6b5b58"
+    "#6b5b58",
+    "Cedar"
   ],
   "Y10": [
     19,
     11,
     14,
-    "#74594f"
+    "#74594f",
+    "Ebony"
   ],
   "Y09": [
     19,
     12,
     14,
-    "#4e3c33"
+    "#4e3c33",
+    "Camel"
   ],
   "M05": [
     20,
     1,
     15,
-    "#d19aaa"
+    "#d19aaa",
+    "Sandal Purple"
   ],
   "M04": [
     20,
     2,
     15,
-    "#fcdfe6"
+    "#fcdfe6",
+    "Cool Pink"
   ],
   "M00": [
     20,
     3,
     15,
-    "#fcd2dc"
+    "#fcd2dc",
+    "Pink Lotus"
   ],
   "M01": [
     20,
     4,
     15,
-    "#f098c9"
+    "#f098c9",
+    "Magenta"
   ],
   "M02": [
     20,
     5,
     15,
-    "#f48cc4"
+    "#f48cc4",
+    "Smoky Pink"
   ],
   "M03": [
     20,
     6,
     15,
-    "#d64871"
+    "#d64871",
+    "Deep Purple"
   ],
   "R00": [
     20,
     7,
     13,
-    "#d17482"
+    "#d17482",
+    "Plum Red"
   ],
   "R04": [
     20,
     8,
     13,
-    "#de4e67"
+    "#de4e67",
+    "Roselle Red"
   ],
   "R05": [
     20,
     9,
     13,
-    "#e6607d"
+    "#e6607d",
+    "Peony Red"
   ],
   "P04": [
     20,
     10,
     12,
-    "#8f5a7f"
+    "#8f5a7f",
+    "Cardamom Purple"
   ],
   "R02": [
     20,
     11,
     13,
-    "#924a6c"
+    "#924a6c",
+    "Amaranth Purple"
   ],
   "R08": [
     20,
     12,
     13,
-    "#9d546a"
+    "#9d546a",
+    "Crimson Purple"
   ],
   "P03": [
     21,
     1,
     12,
-    "#95a9de"
+    "#95a9de",
+    "Periwinkle Blue"
   ],
   "P02": [
     21,
     2,
     12,
-    "#9da8cf"
+    "#9da8cf",
+    "Misty Purple"
   ],
   "B07": [
     21,
     3,
     10,
-    "#4d6d8a"
+    "#4d6d8a",
+    "Flower Blue"
   ],
   "B12": [
     21,
     4,
     10,
-    "#606b87"
+    "#606b87",
+    "Silent Gray"
   ],
   "B10": [
     21,
     5,
     10,
-    "#6f7791"
+    "#6f7791",
+    "Moorland Blue"
   ],
   "B08": [
     21,
     6,
     10,
-    "#656b82"
+    "#656b82",
+    "Magpie Gray"
   ],
   "P07": [
     21,
     7,
     12,
-    "#aca5d9"
+    "#aca5d9",
+    "Neon Purple"
   ],
   "P06": [
     21,
     8,
     12,
-    "#454364"
+    "#454364",
+    "Purple Cyan"
   ],
   "P05": [
     21,
     9,
     12,
-    "#443e6b"
+    "#443e6b",
+    "Nightfall Purple"
   ],
   "Y00": [
     21,
     10,
     14,
-    "#eefbd1"
+    "#eefbd1",
+    "Pear Yellow"
   ],
   "G15": [
     21,
     11,
     11,
-    "#d9dfd0"
+    "#d9dfd0",
+    "Sea Foam"
   ],
   "WG3": [
     21,
     12,
     15,
-    "#9f9d9a"
+    "#9f9d9a",
+    "Warm Gray"
   ],
   "R01": [
     22,
     1,
     13,
-    "#d65454"
+    "#d65454",
+    "Orange Red"
   ],
   "R03": [
     22,
     2,
     13,
-    "#d86971"
+    "#d86971",
+    "Crimson Red"
   ],
   "R06": [
     22,
     3,
     13,
-    "#ae2631"
+    "#ae2631",
+    "Tulip Red"
   ],
   "G03": [
     22,
     4,
     11,
-    "#686649"
+    "#686649",
+    "Pond Green"
   ],
   "Y01": [
     22,
     5,
     14,
-    "#b89536"
+    "#b89536",
+    "Sallow"
   ],
   "Y02": [
     22,
     6,
     14,
-    "#c39341"
+    "#c39341",
+    "Citrus"
   ],
   "E00": [
     22,
     7,
     15,
-    "#fcc79f"
+    "#fcc79f",
+    "Peach Orange"
   ],
   "E01": [
     22,
     8,
     15,
-    "#d87f53"
+    "#d87f53",
+    "Apricot Yellow"
   ],
   "Y06": [
     22,
     9,
     14,
-    "#ca853f"
+    "#ca853f",
+    "Wisteria Yellow"
   ],
   "Y07": [
     22,
     10,
     14,
-    "#b3604a"
+    "#b3604a",
+    "Teak"
   ],
   "Y11": [
     22,
     11,
     14,
-    "#b15d3a"
+    "#b15d3a",
+    "Pumpkin Orange"
   ],
   "Y12": [
     22,
     12,
     14,
-    "#b37f4a"
+    "#b37f4a",
+    "Cork Yellow"
   ],
   "766": [
     23,
     1,
     8,
-    "#8c6783"
+    "#8c6783",
+    "Eggplant"
   ],
   "249": [
     23,
     2,
     3,
-    "#754e79"
+    "#754e79",
+    "Gentain Violet"
   ],
   "613": [
     23,
     3,
     7,
-    "#756293"
+    "#756293",
+    "Grayish Purple"
   ],
   "258": [
     23,
     4,
     3,
-    "#8a5ea2"
+    "#8a5ea2",
+    "Amethyst"
   ],
   "530": [
     23,
     5,
     6,
-    "#b692ca"
+    "#b692ca",
+    "Wisteria"
   ],
   "623": [
     23,
     6,
     7,
-    "#a987c6"
+    "#a987c6",
+    "Light Purple"
   ],
   "251": [
     23,
     7,
     3,
-    "#c48ed0"
+    "#c48ed0",
+    "F-Violet"
   ],
   "643": [
     23,
     8,
     7,
-    "#ad7bae"
+    "#ad7bae",
+    "Dreamy Purple"
   ],
   "207": [
     23,
     9,
     3,
-    "#b7a5b9"
+    "#b7a5b9",
+    "Vintage Purple"
   ],
   "085": [
     23,
     10,
     1,
-    "#e0d0ef"
+    "#e0d0ef",
+    "Pale Purple"
   ],
   "344": [
     23,
     11,
     4,
-    "#c1b1e2"
+    "#c1b1e2",
+    "Misty Mauve Glow"
   ],
   "263": [
     23,
     12,
     3,
-    "#e1d4ee"
+    "#e1d4ee",
+    "Taro Purple"
   ],
   "063": [
     24,
     1,
     1,
-    "#a78ece"
+    "#a78ece",
+    "Aurora Violet"
   ],
   "273": [
     24,
     2,
     3,
-    "#806ec2"
+    "#806ec2",
+    "Flower Purple"
   ],
   "208": [
     24,
     3,
     3,
-    "#7b6cb8"
+    "#7b6cb8",
+    "Lavender Purple"
   ],
   "532": [
     24,
     4,
     6,
-    "#8866a6"
+    "#8866a6",
+    "Blue Lotus"
   ],
   "678": [
     24,
     5,
     7,
-    "#5b4c82"
+    "#5b4c82",
+    "Dark Purple"
   ],
   "706": [
     24,
     6,
     8,
-    "#5f54a3"
+    "#5f54a3",
+    "Purple"
   ],
   "607": [
     24,
     7,
     7,
-    "#7061ad"
+    "#7061ad",
+    "Iris Orchid"
   ],
   "651": [
     24,
     8,
     7,
-    "#8993d5"
+    "#8993d5",
+    "Lilac Purple"
   ],
   "271": [
     24,
     9,
     3,
-    "#909ab7"
+    "#909ab7",
+    "Perlato Purple"
   ],
   "276": [
     24,
     10,
     3,
-    "#454561"
+    "#454561",
+    "Sooty Violet"
   ],
   "076": [
     24,
     11,
     1,
-    "#584658"
+    "#584658",
+    "Twilight Lavender"
   ],
   "068": [
     24,
     12,
     1,
-    "#926eaf"
+    "#926eaf",
+    "Hyacinth Purple"
   ],
   "647": [
     25,
     1,
     7,
-    "#975868"
+    "#975868",
+    "Burgundy Red"
   ],
   "612": [
     25,
     2,
     7,
-    "#f8a4b3"
+    "#f8a4b3",
+    "Pale Pink"
   ],
   "168": [
     25,
     3,
     2,
-    "#ffd4d2"
+    "#ffd4d2",
+    "Rouge Powder"
   ],
   "206": [
     25,
     4,
     3,
-    "#fccfe0"
+    "#fccfe0",
+    "Ivory Pink"
   ],
   "704": [
     25,
     5,
     8,
-    "#fcf0ea"
+    "#fcf0ea",
+    "Soft Pink"
   ],
   "658": [
     25,
     6,
     7,
-    "#fcc2d0"
+    "#fcc2d0",
+    "Rouge-Pink"
   ],
   "036": [
     25,
     7,
     1,
-    "#fdc0ca"
+    "#fdc0ca",
+    "Ballet Pink"
   ],
   "408": [
     25,
     8,
     5,
-    "#e7c1d1"
+    "#e7c1d1",
+    "Pink Purple"
   ],
   "655": [
     25,
     9,
     7,
-    "#fbb2c1"
+    "#fbb2c1",
+    "Light Pink"
   ],
   "940": [
     25,
     10,
     9,
-    "#f2b9cd"
+    "#f2b9cd",
+    "Vibrant Pink"
   ],
   "933": [
     25,
     11,
     9,
-    "#ee96bd"
+    "#ee96bd",
+    "F-Pink"
   ],
   "110": [
     25,
     12,
     2,
-    "#ee82aa"
+    "#ee82aa",
+    "Pink"
   ],
   "183": [
     26,
     1,
     2,
-    "#f4889f"
+    "#f4889f",
+    "Perlato Purple"
   ],
   "004": [
     26,
     2,
     1,
-    "#ea7a98"
+    "#ea7a98",
+    "Berry"
   ],
   "803": [
     26,
     3,
     9,
-    "#fd73b7"
+    "#fd73b7",
+    "F-Magenta"
   ],
   "606": [
     26,
     4,
     7,
-    "#d366a9"
+    "#d366a9",
+    "Hibiscus Pink"
   ],
   "804": [
     26,
     5,
     9,
-    "#c84e8e"
+    "#c84e8e",
+    "Violet"
   ],
   "069": [
     26,
     6,
     1,
-    "#bd4681"
+    "#bd4681",
+    "Rouge Purple"
   ],
   "240": [
     26,
     7,
     3,
-    "#cd5fa3"
+    "#cd5fa3",
+    "Rose Purple"
   ],
   "352": [
     26,
     8,
     4,
-    "#cb5084"
+    "#cb5084",
+    "Burgundy"
   ],
   "682": [
     26,
     9,
     7,
-    "#8f587b"
+    "#8f587b",
+    "Ormosia"
   ],
   "358": [
     26,
     10,
     4,
-    "#8a506e"
+    "#8a506e",
+    "Amaranth Red"
   ],
   "743": [
     26,
     11,
     8,
-    "#ca8490"
+    "#ca8490",
+    "Dusty Rose"
   ],
   "261": [
     26,
     12,
     3,
-    "#914b88"
+    "#914b88",
+    "Aurora Violet"
   ],
   "661": [
     27,
     1,
     7,
-    "#49557f"
+    "#49557f",
+    "Cosmic Blue"
   ],
   "106": [
     27,
     2,
     2,
-    "#3e498f"
+    "#3e498f",
+    "Cobalt Blue"
   ],
   "399": [
     27,
     3,
     4,
-    "#3f519f"
+    "#3f519f",
+    "Enamel Blue"
   ],
   "608": [
     27,
     4,
     7,
-    "#3c57a2"
+    "#3c57a2",
+    "Blue"
   ],
   "387": [
     27,
     5,
     4,
-    "#3b59a4"
+    "#3b59a4",
+    "Persian Blue"
   ],
   "253": [
     27,
     6,
     3,
-    "#5974c1"
+    "#5974c1",
+    "Capri Blue"
   ],
   "673": [
     27,
     7,
     7,
-    "#4a59ab"
+    "#4a59ab",
+    "Klein Blue"
   ],
   "746": [
     27,
     8,
     8,
-    "#809fdb"
+    "#809fdb",
+    "Rattan"
   ],
   "659": [
     27,
     9,
     7,
-    "#83a3e2"
+    "#83a3e2",
+    "Light Rattan"
   ],
   "119": [
     27,
     10,
     2,
-    "#3378c4"
+    "#3378c4",
+    "Azure Blue"
   ],
   "650": [
     27,
     11,
     7,
-    "#4c93dd"
+    "#4c93dd",
+    "Navy"
   ],
   "601": [
     27,
     12,
     7,
-    "#4fa7e6"
+    "#4fa7e6",
+    "Sapphire Blue"
   ],
   "801": [
     28,
     1,
     9,
-    "#55aee9"
+    "#55aee9",
+    "F-Blue"
   ],
   "025": [
     28,
     2,
     1,
-    "#72b1e8"
+    "#72b1e8",
+    "Light Blue"
   ],
   "214": [
     28,
     3,
     3,
-    "#9cbddd"
+    "#9cbddd",
+    "Ceramic Blue"
   ],
   "006": [
     28,
     4,
     1,
-    "#ebf9fa"
+    "#ebf9fa",
+    "Bluish White"
   ],
   "219": [
     28,
     5,
     3,
-    "#47627e"
+    "#47627e",
+    "Dark Cyan"
   ],
   "302": [
     28,
     6,
     4,
-    "#436087"
+    "#436087",
+    "Midnight Blue"
   ],
   "011": [
     28,
     7,
     1,
-    "#4e6892"
+    "#4e6892",
+    "Dark Blue"
   ],
   "617": [
     28,
     8,
     7,
-    "#546b96"
+    "#546b96",
+    "Deep Blue"
   ],
   "391": [
     28,
     9,
     4,
-    "#426f92"
+    "#426f92",
+    "Navy Blue"
   ],
   "313": [
     28,
     10,
     4,
-    "#35749c"
+    "#35749c",
+    "Cyan"
   ],
   "616": [
     28,
     11,
     7,
-    "#418fb6"
+    "#418fb6",
+    "Soft Blue"
   ],
   "194": [
     28,
     12,
     2,
-    "#3f78ab"
+    "#3f78ab",
+    "Cerulean"
   ],
   "558": [
     29,
     1,
     6,
-    "#404354"
+    "#404354",
+    "Pine Soot Ink"
   ],
   "611": [
     29,
     2,
     7,
-    "#323432"
+    "#323432",
+    "Black"
   ],
   "540": [
     29,
     3,
     6,
-    "#576978"
+    "#576978",
+    "Twilight"
   ],
   "174": [
     29,
     4,
     2,
-    "#3f4953"
+    "#3f4953",
+    "Eclipse Gray"
   ],
   "176": [
     29,
     5,
     2,
-    "#6f7173"
+    "#6f7173",
+    "Meteor Gray"
   ],
   "574": [
     29,
     6,
     6,
-    "#edfdf5"
+    "#edfdf5",
+    "Milky Cyan"
   ],
   "600": [
     29,
     7,
     7,
-    "#ffffff"
+    "#ffffff",
+    "White"
   ],
   "559": [
     29,
     8,
     6,
-    "#f7f7f8"
+    "#f7f7f8",
+    "Jasmine White"
   ],
   "938": [
     29,
     9,
     9,
-    "#c5cad2"
+    "#c5cad2",
+    "Misty Cyan"
   ],
   "113": [
     29,
     10,
     2,
-    "#b5b8b9"
+    "#b5b8b9",
+    "Light Warm Gray"
   ],
   "686": [
     29,
     11,
     7,
-    "#cdcec6"
+    "#cdcec6",
+    "Light Gray"
   ],
   "764": [
     29,
     12,
     8,
-    "#cac0b5"
+    "#cac0b5",
+    "Milky Coffee"
   ],
   "285": [
     30,
     1,
     3,
-    "#f4e9d4"
+    "#f4e9d4",
+    "Ivory White"
   ],
   "070": [
     30,
     2,
     1,
-    "#cac5b1"
+    "#cac5b1",
+    "Pinkish White"
   ],
   "752": [
     30,
     3,
     8,
-    "#e2ddc0"
+    "#e2ddc0",
+    "Mousse"
   ],
   "042": [
     30,
     4,
     1,
-    "#eae7de"
+    "#eae7de",
+    "Silvery Gray"
   ],
   "711": [
     30,
     5,
     8,
-    "#c2b186"
+    "#c2b186",
+    "Tan"
   ],
   "233": [
     30,
     6,
     3,
-    "#c1beaf"
+    "#c1beaf",
+    "Griege"
   ],
   "528": [
     30,
     7,
     6,
-    "#c6b9a5"
+    "#c6b9a5",
+    "Taupe Gray"
   ],
   "022": [
     30,
     8,
     1,
-    "#e3ccbd"
+    "#e3ccbd",
+    "Mauve Taupe"
   ],
   "924": [
     30,
     9,
     9,
-    "#c5b9a7"
+    "#c5b9a7",
+    "Warm Brown"
   ],
   "323": [
     30,
     10,
     4,
-    "#b8b194"
+    "#b8b194",
+    "Curious Mind"
   ],
   "464": [
     30,
     11,
     5,
-    "#746652"
+    "#746652",
+    "Russet"
   ],
   "244": [
     30,
     12,
     3,
-    "#5d4e51"
+    "#5d4e51",
+    "Brownish Black"
   ],
   "005": [
     31,
     1,
     1,
-    "#bada97"
+    "#bada97",
+    "Palm Green"
   ],
   "588": [
     31,
     2,
     6,
-    "#d1e48f"
+    "#d1e48f",
+    "Light Spring Green"
   ],
   "229": [
     31,
     3,
     3,
-    "#ccdd89"
+    "#ccdd89",
+    "Pea Green"
   ],
   "744": [
     31,
     4,
     8,
-    "#d7f1b0"
+    "#d7f1b0",
+    "Jade White"
   ],
   "586": [
     31,
     5,
     6,
-    "#a19e7d"
+    "#a19e7d",
+    "Bamboo Shadow"
   ],
   "227": [
     31,
     6,
     3,
-    "#c8ceb0"
+    "#c8ceb0",
+    "Seafoam Green"
   ],
   "228": [
     31,
     7,
     3,
-    "#a9b459"
+    "#a9b459",
+    "Pistachio"
   ],
   "241": [
     31,
     8,
     3,
-    "#c1cc59"
+    "#c1cc59",
+    "Leaf Buds"
   ],
   "424": [
     31,
     9,
     5,
-    "#c7d767"
+    "#c7d767",
+    "Willow Green"
   ],
   "296": [
     31,
     10,
     3,
-    "#d8e77b"
+    "#d8e77b",
+    "Matcha"
   ],
   "585": [
     31,
     11,
     6,
-    "#ded673"
+    "#ded673",
+    "Yellowish Green"
   ],
   "385": [
     31,
     12,
     4,
-    "#eee67e"
+    "#eee67e",
+    "Mustard Yellow"
   ],
   "460": [
     32,
     1,
     5,
-    "#c8b857"
+    "#c8b857",
+    "Perlato Purple"
   ],
   "776": [
     32,
     2,
     8,
-    "#9b9255"
+    "#9b9255",
+    "Native Yellow"
   ],
   "652": [
     32,
     3,
     7,
-    "#d2be78"
+    "#d2be78",
+    "Military Yellow"
   ],
   "515": [
     32,
     4,
     6,
-    "#c5b47c"
+    "#c5b47c",
+    "Ochre"
   ],
   "775": [
     32,
     5,
     8,
-    "#9b7f51"
+    "#9b7f51",
+    "Tea Brown"
   ],
   "451": [
     32,
     6,
     5,
-    "#c09458"
+    "#c09458",
+    "Yellowish Brown"
   ],
   "925": [
     32,
     7,
     9,
-    "#b49874"
+    "#b49874",
+    "Pale Amber Yellow"
   ],
   "749": [
     32,
     8,
     8,
-    "#dbc393"
+    "#dbc393",
+    "Light Ginger"
   ],
   "502": [
     32,
     9,
     6,
-    "#cab783"
+    "#cab783",
+    "Medieval Yellow"
   ],
   "133": [
     32,
     10,
     2,
-    "#fef1ba"
+    "#fef1ba",
+    "Pale Yellow"
   ],
   "740": [
     32,
     11,
     8,
-    "#fdea91"
+    "#fdea91",
+    "Sunny Yellow"
   ],
   "626": [
     32,
     12,
     7,
-    "#fdfbc3"
+    "#fdfbc3",
+    "Sweet Lemon"
   ],
   "G12": [
     33,
     1,
     11,
-    "#93d7d5"
+    "#93d7d5",
+    "Grass Ash Green"
   ],
   "G09": [
     33,
     2,
     11,
-    "#568692"
+    "#568692",
+    "Fish Cyan"
   ],
   "G04": [
     33,
     3,
     11,
-    "#5c7071"
+    "#5c7071",
+    "Dark Olive"
   ],
   "G00": [
     33,
     4,
     11,
-    "#95cb5c"
+    "#95cb5c",
+    "Vivid Lime"
   ],
   "G01": [
     33,
     5,
     11,
-    "#83c160"
+    "#83c160",
+    "Starlight Green"
   ],
   "G06": [
     33,
     6,
     11,
-    "#9c9d60"
+    "#9c9d60",
+    "Chartreuse"
   ],
   "G08": [
     33,
     7,
     11,
-    "#446b6c"
+    "#446b6c",
+    "Imperial Green"
   ],
   "G11": [
     33,
     8,
     11,
-    "#64c0a0"
+    "#64c0a0",
+    "Deep Bright Green"
   ],
   "G02": [
     33,
     9,
     11,
-    "#459b7b"
+    "#459b7b",
+    "Vivid Green"
   ],
   "G13": [
     33,
     10,
     11,
-    "#a1e8a5"
+    "#a1e8a5",
+    "Neon Green"
   ],
   "G07": [
     33,
     11,
     11,
-    "#b3ea9f"
+    "#b3ea9f",
+    "Light Green"
   ],
   "G05": [
     33,
     12,
     11,
-    "#82936e"
+    "#82936e",
+    "Green Grey"
   ],
   "B04": [
     34,
     1,
     10,
-    "#56acc3"
+    "#56acc3",
+    "Turquoise Green"
   ],
   "B05": [
     34,
     2,
     10,
-    "#3d8fbf"
+    "#3d8fbf",
+    "Teal Cyan"
   ],
   "CG0": [
     34,
     3,
     15,
-    "#666a6b"
+    "#666a6b",
+    "Neutral Gray"
   ],
   "WG2": [
     34,
     4,
     15,
-    "#4b5656"
+    "#4b5656",
+    "Charcoal Gray"
   ],
   "G10": [
     34,
     5,
     11,
-    "#6d6b56"
+    "#6d6b56",
+    "Osmanthus Green"
   ],
   "Y16": [
     34,
     6,
     14,
-    "#615b52"
+    "#615b52",
+    "Burnt Umber"
   ],
   "B03": [
     34,
     7,
     10,
-    "#8ccff1"
+    "#8ccff1",
+    "Bright Blue"
   ],
   "B06": [
     34,
     8,
     10,
-    "#c8ddf0"
+    "#c8ddf0",
+    "Baby Blue"
   ],
   "P01": [
     34,
     9,
     12,
-    "#c3c9e5"
+    "#c3c9e5",
+    "Moonlight Purple"
   ],
   "B00": [
     34,
     10,
     10,
-    "#aed3e9"
+    "#aed3e9",
+    "Starlight Blue"
   ],
   "B01": [
     34,
     11,
     10,
-    "#65b8d6"
+    "#65b8d6",
+    "Ceramic Cyan"
   ],
   "B11": [
     34,
     12,
     10,
-    "#6c87a2"
+    "#6c87a2",
+    "Storm Gray"
   ],
   "M09": [
     35,
     1,
     15,
-    "#ffe2ec"
+    "#ffe2ec",
+    "Illusion Pink"
   ],
   "M08": [
     35,
     2,
     15,
-    "#e894b1"
+    "#e894b1",
+    "Lotus Bud Pink"
   ],
   "R19": [
     35,
     3,
     13,
-    "#df647b"
+    "#df647b",
+    "Strawberry Pink"
   ],
   "P16": [
     35,
     4,
     12,
-    "#6d596e"
+    "#6d596e",
+    "Dogwood Purple"
   ],
   "M07": [
     35,
     5,
     15,
-    "#8b7581"
+    "#8b7581",
+    "Plum Brown"
   ],
   "R17": [
     35,
     6,
     13,
-    "#c9acac"
+    "#c9acac",
+    "Misty Brown"
   ],
   "R10": [
     35,
     7,
     13,
-    "#f06156"
+    "#f06156",
+    "Blazing Red"
   ],
   "E02": [
     35,
     8,
     15,
-    "#d3715d"
+    "#d3715d",
+    "Memphis Orange"
   ],
   "R11": [
     35,
     9,
     13,
-    "#ea6963"
+    "#ea6963",
+    "Neon Red"
   ],
   "R09": [
     35,
     10,
     13,
-    "#e65c62"
+    "#e65c62",
+    "Begonia Red"
   ],
   "R20": [
     35,
     11,
     13,
-    "#ea6d76"
+    "#ea6d76",
+    "Watermelon Red"
   ],
   "R14": [
     35,
     12,
     13,
-    "#b65871"
+    "#b65871",
+    "Madder Red"
   ],
   "E03": [
     36,
     1,
     15,
-    "#feb4a1"
+    "#feb4a1",
+    "Champagne Pink"
   ],
   "R12": [
     36,
     2,
     13,
-    "#ffbabd"
+    "#ffbabd",
+    "F-Light Red"
   ],
   "E04": [
     36,
     3,
     15,
-    "#fabcb0"
+    "#fabcb0",
+    "Illusion Orange"
   ],
   "Y08": [
     36,
     4,
     14,
-    "#ca815d"
+    "#ca815d",
+    "Yellow Ochre"
   ],
   "R13": [
     36,
     5,
     13,
-    "#ffced1"
+    "#ffced1",
+    "F-Water Pink"
   ],
   "R15": [
     36,
     6,
     13,
-    "#a94d61"
+    "#a94d61",
+    "Bright Red"
   ],
   "CG5": [
     36,
     7,
     15,
-    "#3e434e"
+    "#3e434e",
+    "Elegant Grey"
   ],
   "B15": [
     36,
     8,
     10,
-    "#364b62"
+    "#364b62",
+    "Sky Black"
   ],
   "P14": [
     36,
     9,
     12,
-    "#4a476b"
+    "#4a476b",
+    "New Violet"
   ],
   "WG5": [
     36,
     10,
     15,
-    "#868287"
+    "#868287",
+    "Reed Ash Grey"
   ],
   "WG4": [
     36,
     11,
     15,
-    "#a7a4a8"
+    "#a7a4a8",
+    "Misty Grey"
   ],
   "WG6": [
     36,
     12,
     15,
-    "#868187"
+    "#868187",
+    "Misty Taupe"
   ]
 }
